@@ -1,0 +1,11 @@
+# Ignore the massive upstream parent source trees
+parents/
+
+# Ignore local Android Studio configuration junk
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Ignore temporary build artifacts
+src/out/
